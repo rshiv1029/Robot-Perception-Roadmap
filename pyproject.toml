@@ -29,3 +29,7 @@ dev = [
 
 [tool.uv]
 package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["01-math-and-transforms/src"]
+testpaths = ["01-math-and-transforms/tests"]
